@@ -1,9 +1,22 @@
-<img src="assets/header.svg" alt="Beedb" width="100%">
+<img src="assets/header.svg" alt="Ded | Beedb" width="100%">
 
-Oi, sou o Ded. Estou estudando front-end e uso o GitHub pra guardar os projetos que vou fazendo pelo caminho.
+Sou o Ded. Estudo front-end e uso o GitHub pra guardar meus projetos de estudo e ferramentas pessoais.
 
-O principal por enquanto é o [Ded Hub](https://github.com/Beedb/Ded-HUB), uma página onde juntei os materiais gratuitos de HTML, CSS e JavaScript que eu uso pra estudar, separados por nível e idioma.
+Também mexo com Linux, Python, Obsidian e alguns projetos de hardware. Nas horas vagas, jogo RPG de mesa.
 
-Fora isso, mexo com Linux, Python, Obsidian e de vez em quando um projeto de hardware. Nas horas vagas, RPG de mesa.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-252B35?style=flat-square&logo=html5&logoColor=8AB4F8" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-252B35?style=flat-square&logo=css&logoColor=8AB4F8" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-252B35?style=flat-square&logo=javascript&logoColor=8AB4F8" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-252B35?style=flat-square&logo=python&logoColor=8AB4F8" alt="Python">
+  <img src="https://img.shields.io/badge/Linux-252B35?style=flat-square&logo=linux&logoColor=8AB4F8" alt="Linux">
+</p>
 
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+## Projetos
+
+- [Ded Hub](https://github.com/Beedb/Ded-HUB) — materiais gratuitos de front-end.
+- [Yggdrasil](https://github.com/Beedb/Yggdrasil) — painel pessoal de produtividade.
+- [Skáld](https://github.com/Beedb/skald) — reprodutor de música local.
+- [Mímir](https://github.com/Beedb/mimir) — gerenciador de RPG de mesa.
+- [Escudo do Mestre](https://github.com/Beedb/escudo-do-mestre) — ferramenta de RPG para uso pessoal.
+- [DUOPobre](https://github.com/Beedb/duo-historia) — lições de história e matemática.
