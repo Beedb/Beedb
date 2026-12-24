@@ -19,4 +19,3 @@ Também mexo com Linux, Python, Obsidian e alguns projetos de hardware. Nas hora
 - [Skáld](https://github.com/Beedb/skald) — reprodutor de música local.
 - [Mímir](https://github.com/Beedb/mimir) — gerenciador de RPG de mesa.
 - [Escudo do Mestre](https://github.com/Beedb/escudo-do-mestre) — ferramenta de RPG para uso pessoal.
-- [DUOPobre](https://github.com/Beedb/duo-historia) — lições de história e matemática.
